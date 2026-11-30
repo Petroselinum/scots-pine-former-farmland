@@ -1,0 +1,5 @@
+przebieg/
+*.py
+*.sh
+*.log
+.ipynb_checkpoints/

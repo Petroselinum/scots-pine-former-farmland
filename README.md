@@ -15,7 +15,6 @@ The study compares managed stands dominated by Scots pine (*Pinus sylvestris* L.
 
 - `pine_stand_origin_analysis.ipynb` is a Jupyter notebook (R kernel) with the code and results of all analyses, executed on the full data set. It reproduces Tables 1–3, Figures 2–6, Supplementary Figures S1–S3 and Supplementary Tables S1–S31 of the article. Figure 1 is a map prepared in GIS software and is not produced by the notebook.
 - With `save_outputs <- TRUE`, the figures are saved under the numbers used in the article: `figure_2a.png`, `figure_2b.png` and `figure_3.png` to `figure_6.png` (Figs 2–6), and `figure_S1.png` to `figure_S3.png` (Supplementary Figs S1–S3).
-- An earlier version of the code, prepared for a submission to *Forest Ecology and Management*, is archived in Zenodo (https://doi.org/10.5281/zenodo.24203472). Compared with that version, the present notebook excludes plots in national parks and nature reserves; adds Section 7 (remeasured plots in NFI cycles III and IV: change in growing stock volume compared with the chronosequence, 5-year volume balance adjusted for site fertility group, and the harvest-to-increment ratio with its test; Fig. 3, Tables S23–S28) and Section 8 (forest ownership and management history: sensitivity analyses and causes of stand damage; Tables S29–S31); and uses the table and figure numbers of the Forestry article. The Shannon index (also as a predictor in the growing stock volume model) and the multivariate analyses of species composition (PCA, envfit, RDA and PERMDISP) were removed.
 
 ## Data
 
@@ -54,16 +53,3 @@ Section 9 of the notebook lists the versions found at run time.
    A full run takes about 3 minutes.
 
 With `save_outputs <- TRUE` (the default), figures (PNG, 300 dpi) and tables (CSV and JSON) are also written to `output/`. The cluster bootstraps use a fixed random seed (`set.seed(2026)`), so repeated runs give the same results.
-
-The R code was written with the assistance of the generative AI model Claude Opus 5.5 (Anthropic) and was reviewed by the authors (‘Software’ in the article).
-
-## Citation
-
-If you use this code, please cite the article and the archived version of the code:
-
-- Zięba, S., Budniak, P., Banaś, J., Bujoczek, L. Afforestation or natural succession? Growing stock and mortality of Scots pine stands on former farmland. Submitted to *Forestry: An International Journal of Forest Research*.
-- Code: Zenodo, https://doi.org/10.5281/zenodo.[DOI of this release].
-
-## License
-
-CC BY 4.0, as stated in the Zenodo record.
